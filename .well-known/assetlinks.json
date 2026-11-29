@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.knowway.india",
+      "sha256_cert_fingerprints": [
+        "1A:35:CB:49:D9:46:FF:56:27:16:D3:FB:D7:EB:34:2F:7C:64:80:09:36:D9:24:B5:3D:82:17:79:9A:EA:CC:F0"
+      ]
+    }
+  }
+]

@@ -17,25 +17,10 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/place/:id",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/route/:token",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/itinerary/:token",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/trail/:token",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/weekend-trip/:token",
-      "destination": "/index.html"
-    }
+    { "source": "/place/:id", "destination": "/index.html" },
+    { "source": "/route/:token", "destination": "/index.html" },
+    { "source": "/itinerary/:token", "destination": "/index.html" },
+    { "source": "/trail/:token", "destination": "/index.html" },
+    { "source": "/weekend-trip/:token", "destination": "/index.html" }
   ]
 }

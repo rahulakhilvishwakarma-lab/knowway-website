@@ -1,0 +1,51 @@
+.kw-share-fallback {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: min(1160px, calc(100% - 32px));
+  margin: 22px auto;
+  padding: 22px 58px 22px 24px;
+  border: 1px solid #e9e1dc;
+  border-left: 4px solid #f3b41b;
+  border-radius: 18px;
+  background: #fcfaf7;
+  box-shadow: 0 12px 32px rgb(43 9 18 / 8%);
+  color: #271b1c;
+}
+.kw-share-copy { min-width: 0; }
+.kw-share-eyebrow {
+  color: #6a2938;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+.kw-share-copy h2 {
+  margin: 5px 0;
+  color: #4a1020;
+  font: 600 clamp(21px, 3vw, 27px)/1.2 Georgia, "Times New Roman", serif;
+}
+.kw-share-copy p { margin: 0 0 5px; color: #71696a; font-size: 14px; }
+.kw-share-reference { color: #71696a; font-size: 11px; overflow-wrap: anywhere; }
+.kw-share-actions { display: flex; flex: 0 0 auto; flex-wrap: wrap; gap: 10px; }
+.kw-share-actions a {
+  display: inline-flex; min-height: 43px; align-items: center; justify-content: center;
+  padding: 0 17px; border-radius: 999px; font-size: 12px; font-weight: 800;
+}
+.kw-share-open { background: #4a1020; color: #fff !important; }
+.kw-share-install { border: 1px solid #4a1020; color: #4a1020 !important; }
+.kw-share-dismiss {
+  position: absolute; top: 9px; right: 12px; width: 30px; height: 30px;
+  border: 0; border-radius: 50%; background: transparent; color: #71696a;
+  font-size: 23px; line-height: 1; cursor: pointer;
+}
+.kw-share-actions a:focus-visible, .kw-share-dismiss:focus-visible {
+  outline: 3px solid #f3b41b; outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .kw-share-fallback { align-items: stretch; flex-direction: column; gap: 14px; padding: 20px 46px 20px 18px; }
+  .kw-share-actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .kw-share-actions a { padding: 0 10px; text-align: center; }
+}

@@ -294,42 +294,6 @@
 <script>
       document.getElementById("year").textContent = new Date().getFullYear();
 
-      // Set window.KNOWWAY_STATS_ENDPOINT to a public, read-only JSON endpoint
-      // returning { touristPlaces, travelExplorers, routesGenerated,
-      // tripsPlanned, itineraries, placesExplored }.
-      async function loadKnowwayStats() {
-        const status = document.getElementById("numbers-status");
-        const endpoint = window.KNOWWAY_STATS_ENDPOINT;
-        if (!endpoint) return;
-        try {
-          const response = await fetch(endpoint, { headers: { Accept: "application/json" }, cache: "no-store" });
-          if (!response.ok) throw new Error("Statistics feed unavailable");
-          const payload = await response.json();
-          const stats = payload.stats || payload;
-          const section = document.getElementById("knowway-numbers");
-          const cards = document.querySelectorAll("#knowway-numbers .number-card");
-          cards.forEach((card) => { card.hidden = true; });
-          const keys = ["touristPlaces", "travelExplorers", "routesGenerated", "tripsPlanned", "itineraries", "placesExplored"];
-          let visibleCount = 0;
-          keys.forEach((key) => {
-            const value = stats[key];
-            const node = document.querySelector(`[data-stat="${key}"]`);
-            if (node && Number.isFinite(Number(value)) && value !== null && value !== "") {
-              node.textContent = new Intl.NumberFormat("en-IN").format(Number(value));
-              node.closest(".number-card").hidden = false;
-              visibleCount += 1;
-            }
-          });
-          if (visibleCount > 0) {
-            section.hidden = false;
-            status.textContent = "Live platform figures · Updated " + new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
-          }
-        } catch (error) {
-          // Keep the section hidden rather than showing empty or stale-looking figures.
-        }
-      }
-      loadKnowwayStats();
-
       const menuButton = document.getElementById("menu-btn");
       const menuPanel = document.getElementById("menu-panel");
 

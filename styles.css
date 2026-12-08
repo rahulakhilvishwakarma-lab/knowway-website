@@ -546,8 +546,8 @@ button:focus-visible {
   padding: clamp(32px, 6vw, 70px);
   border-radius: 26px;
   background:
-    linear-gradient(105deg, rgb(7 59 53 / 96%), rgb(11 91 80 / 82%) 62%, rgb(11 91 80 / 53%)),
-    url("assets/rajasthan-fort-lake.webp") center 48% / cover;
+    linear-gradient(90deg, rgb(7 59 53 / 98%) 0%, rgb(7 59 53 / 94%) 38%, rgb(11 91 80 / 62%) 58%, rgb(11 91 80 / 8%) 100%),
+    url("assets/rajasthan-fort-lake.webp") right center / cover no-repeat;
   color: var(--white);
 }
 

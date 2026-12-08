@@ -547,7 +547,7 @@ button:focus-visible {
   border-radius: 26px;
   background:
     linear-gradient(105deg, rgb(7 59 53 / 96%), rgb(11 91 80 / 82%) 62%, rgb(11 91 80 / 53%)),
-    url("assets/knowway-hero-fort.jpg") center 48% / cover;
+    url("assets/rajasthan-fort-lake.webp") center 48% / cover;
   color: var(--white);
 }
 

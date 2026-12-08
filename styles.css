@@ -1,15 +1,15 @@
 :root {
   color-scheme: light;
-  --maroon: #4a1020;
-  --maroon-deep: #2b0912;
-  --maroon-soft: #6a2938;
+  --maroon: #0b5b50;
+  --maroon-deep: #073b35;
+  --maroon-soft: #18796b;
   --gold: #f3b41b;
   --ink: #271b1c;
   --muted: #71696a;
   --paper: #fcfaf7;
   --line: #e9e1dc;
   --white: #fff;
-  --shadow: 0 22px 60px rgb(43 9 18 / 10%);
+  --shadow: 0 22px 60px rgb(7 59 53 / 10%);
 }
 
 * {
@@ -55,7 +55,7 @@ button:focus-visible {
   position: sticky;
   z-index: 20;
   top: 0;
-  border-bottom: 1px solid rgb(74 16 32 / 8%);
+  border-bottom: 1px solid rgb(11 91 80 / 8%);
   background: rgb(255 255 255 / 94%);
   backdrop-filter: blur(16px);
 }
@@ -178,8 +178,8 @@ button:focus-visible {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(43 9 18 / 94%) 0%, rgb(43 9 18 / 82%) 38%, rgb(43 9 18 / 25%) 76%, rgb(43 9 18 / 22%) 100%),
-    linear-gradient(0deg, rgb(43 9 18 / 18%), transparent 50%);
+    linear-gradient(90deg, rgb(7 59 53 / 94%) 0%, rgb(7 59 53 / 82%) 38%, rgb(7 59 53 / 25%) 76%, rgb(7 59 53 / 22%) 100%),
+    linear-gradient(0deg, rgb(7 59 53 / 18%), transparent 50%);
   content: "";
 }
 
@@ -319,7 +319,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 22px;
   background: var(--white);
-  box-shadow: 0 8px 26px rgb(43 9 18 / 4%);
+  box-shadow: 0 8px 26px rgb(7 59 53 / 4%);
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
 
@@ -546,7 +546,7 @@ button:focus-visible {
   padding: clamp(32px, 6vw, 70px);
   border-radius: 26px;
   background:
-    linear-gradient(105deg, rgb(43 9 18 / 96%), rgb(74 16 32 / 82%) 62%, rgb(74 16 32 / 53%)),
+    linear-gradient(105deg, rgb(7 59 53 / 96%), rgb(11 91 80 / 82%) 62%, rgb(11 91 80 / 53%)),
     url("assets/knowway-hero-fort.jpg") center 48% / cover;
   color: var(--white);
 }
@@ -1092,8 +1092,8 @@ button:focus-visible {
 
   .hero::before {
     background:
-      linear-gradient(90deg, rgb(43 9 18 / 85%), rgb(43 9 18 / 50%) 100%),
-      linear-gradient(0deg, rgb(43 9 18 / 35%), transparent 80%);
+      linear-gradient(90deg, rgb(7 59 53 / 85%), rgb(7 59 53 / 50%) 100%),
+      linear-gradient(0deg, rgb(7 59 53 / 35%), transparent 80%);
   }
 
   .hero-image {
@@ -1282,7 +1282,7 @@ button:focus-visible {
 .numbers-heading h2 { margin: 10px 0 10px; color: var(--maroon); font-family: Georgia, serif; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; }
 .numbers-heading p { margin: 0; color: var(--muted); font-size: 16px; }
 .numbers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.number-card { min-height: 190px; padding: 23px 22px 20px; display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #ece3dc; border-radius: 15px; box-shadow: 0 10px 28px rgb(43 9 18 / 4%); }
+.number-card { min-height: 190px; padding: 23px 22px 20px; display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #ece3dc; border-radius: 15px; box-shadow: 0 10px 28px rgb(7 59 53 / 4%); }
 .number-icon { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 11px; background: #f8f0e7; color: var(--maroon); font-size: 22px; }
 .number-value { color: var(--maroon); font-family: Georgia, serif; font-size: clamp(30px, 3.5vw, 40px); line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; }
 .number-label { margin-top: 9px; color: var(--ink); font-size: 15px; font-weight: 700; }
@@ -1331,12 +1331,12 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 18px;
   background: var(--white);
-  box-shadow: 0 8px 26px rgb(43 9 18 / 4%);
+  box-shadow: 0 8px 26px rgb(7 59 53 / 4%);
   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
 }
 .experience-card:hover {
   transform: translateY(-3px);
-  border-color: rgb(74 16 32 / 22%);
+  border-color: rgb(11 91 80 / 22%);
   box-shadow: var(--shadow);
 }
 .experience-number {

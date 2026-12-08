@@ -187,7 +187,7 @@
 </div>
 </div>
 </section>
-<section aria-labelledby="numbers-title" class="numbers-section" id="knowway-numbers">
+<section aria-labelledby="numbers-title" class="numbers-section" id="knowway-numbers" hidden>
 <div class="wrap">
 <div class="numbers-heading">
 <div class="eyebrow">The Knowway community</div>
@@ -310,17 +310,26 @@
           if (!response.ok) throw new Error("Statistics feed unavailable");
           const payload = await response.json();
           const stats = payload.stats || payload;
+          const section = document.getElementById("knowway-numbers");
+          const cards = document.querySelectorAll("#knowway-numbers .number-card");
+          cards.forEach((card) => { card.hidden = true; });
           const keys = ["touristPlaces", "travelExplorers", "routesGenerated", "tripsPlanned", "itineraries", "placesExplored"];
+          let visibleCount = 0;
           keys.forEach((key) => {
             const value = stats[key];
             const node = document.querySelector(`[data-stat="${key}"]`);
             if (node && Number.isFinite(Number(value)) && value !== null && value !== "") {
               node.textContent = new Intl.NumberFormat("en-IN").format(Number(value));
+              node.closest(".number-card").hidden = false;
+              visibleCount += 1;
             }
           });
-          status.textContent = "Live platform figures · Updated " + new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
+          if (visibleCount > 0) {
+            section.hidden = false;
+            status.textContent = "Live platform figures · Updated " + new Date().toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
+          }
         } catch (error) {
-          status.textContent = "Live statistics are temporarily unavailable.";
+          // Keep the section hidden rather than showing empty or stale-looking figures.
         }
       }
       loadKnowwayStats();

@@ -1337,7 +1337,7 @@ button:focus-visible {
 }
 .experience-card-image {
   display: block;
-  width: 100%;
+  width: 88px;
   height: 88px;
   flex: 0 0 88px;
   margin: 0 0 13px;

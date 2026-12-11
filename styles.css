@@ -1820,3 +1820,234 @@ button:focus-visible {
     font-size: 10px;
   }
 }
+
+
+/* Discover. Choose. Go. — four purpose-coloured information cards */
+#knowway-highlights.quick-facts {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 58px 0 54px;
+  background: linear-gradient(180deg, #f6faf8 0%, #f1f8f5 100%);
+  border: 0;
+}
+#knowway-highlights .highlights-heading {
+  max-width: 760px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+#knowway-highlights .highlights-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #39877b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .16em;
+}
+#knowway-highlights .highlights-heading h2 {
+  margin: 0;
+  color: #164b43;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(32px, 4.2vw, 44px);
+  line-height: 1.12;
+  letter-spacing: -.7px;
+}
+#knowway-highlights .highlights-heading p {
+  max-width: 660px;
+  margin: 11px auto 0;
+  color: #687570;
+  font-size: 14px;
+  line-height: 1.6;
+}
+#knowway-highlights .quick-facts-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+#knowway-highlights .quick-fact {
+  min-width: 0;
+  min-height: 190px;
+  padding: 20px 17px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 8px;
+  border: 1px solid transparent;
+  border-radius: 18px;
+  text-align: left;
+  box-shadow: 0 8px 22px rgb(29 58 49 / 6%);
+}
+#knowway-highlights .fact-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 5px;
+  border-radius: 12px;
+}
+#knowway-highlights .fact-icon svg {
+  width: 28px;
+  height: 28px;
+}
+#knowway-highlights .quick-fact strong {
+  color: #173f39;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 2.8vw, 32px);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -.5px;
+}
+#knowway-highlights .quick-fact .fact-label {
+  color: #244b43;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+#knowway-highlights .quick-fact small {
+  color: #687570;
+  font-size: 11px;
+  line-height: 1.5;
+}
+#knowway-highlights .fact-attractions {
+  background: #fff4e6;
+  border-color: #f4e5d1;
+}
+#knowway-highlights .fact-attractions .fact-icon {
+  color: #d58a35;
+  background: #fbe6c8;
+}
+#knowway-highlights .fact-states {
+  background: #eaf3ff;
+  border-color: #dce9f8;
+}
+#knowway-highlights .fact-states .fact-icon {
+  color: #4388d8;
+  background: #d9eaff;
+}
+#knowway-highlights .fact-experience {
+  background: #f2edff;
+  border-color: #e7defb;
+}
+#knowway-highlights .fact-experience .fact-icon {
+  color: #8b68d4;
+  background: #e6dcff;
+}
+#knowway-highlights .fact-routes {
+  background: #eaf8ef;
+  border-color: #d9eddf;
+}
+#knowway-highlights .fact-routes .fact-icon {
+  color: #319b72;
+  background: #d9f0e2;
+}
+#knowway-highlights .highlights-note {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 18px;
+  padding: 20px 25px;
+  border: 1px solid #e0eee8;
+  border-radius: 17px;
+  background: #fff;
+  box-shadow: 0 7px 20px rgb(29 58 49 / 5%);
+}
+#knowway-highlights .note-star {
+  flex: 0 0 42px;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border-right: 1px solid #e4ece8;
+  padding-right: 15px;
+  color: #32977c;
+  font-size: 27px;
+}
+#knowway-highlights .highlights-note span {
+  color: #b8a4b2;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+#knowway-highlights .highlights-note h3 {
+  margin: 4px 0 5px;
+  color: #164b43;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  line-height: 1.25;
+}
+#knowway-highlights .highlights-note p {
+  margin: 0;
+  color: #687570;
+  font-size: 12px;
+  line-height: 1.5;
+}
+@media (max-width: 700px) {
+  #knowway-highlights.quick-facts {
+    padding: 42px 0 38px;
+  }
+  #knowway-highlights .highlights-heading {
+    margin-bottom: 24px;
+    padding: 0 4px;
+  }
+  #knowway-highlights .highlights-heading h2 {
+    font-size: 34px;
+  }
+  #knowway-highlights .highlights-heading p {
+    font-size: 12px;
+  }
+  #knowway-highlights .quick-facts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+  #knowway-highlights .quick-fact {
+    min-height: 176px;
+    padding: 15px 13px 14px;
+    gap: 7px;
+    border-radius: 15px;
+  }
+  #knowway-highlights .fact-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+  }
+  #knowway-highlights .fact-icon svg {
+    width: 25px;
+    height: 25px;
+  }
+  #knowway-highlights .quick-fact strong {
+    font-size: 25px;
+  }
+  #knowway-highlights .quick-fact .fact-label {
+    font-size: 11px;
+  }
+  #knowway-highlights .quick-fact small {
+    font-size: 10px;
+  }
+  #knowway-highlights .highlights-note {
+    align-items: flex-start;
+    gap: 12px;
+    margin-top: 13px;
+    padding: 16px 14px;
+  }
+  #knowway-highlights .note-star {
+    flex-basis: 29px;
+    width: 29px;
+    height: 35px;
+    padding-right: 8px;
+    font-size: 23px;
+  }
+  #knowway-highlights .highlights-note h3 {
+    font-size: 17px;
+  }
+  #knowway-highlights .highlights-note p {
+    font-size: 10px;
+  }
+}

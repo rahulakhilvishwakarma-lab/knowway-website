@@ -1,11 +1,11 @@
 :root {
   color-scheme: light;
-  --maroon: #236f64;
-  --maroon-deep: #123f3a;
-  --maroon-soft: #39877b;
+  --teal: #23796d;
+  --teal-deep: #164b43;
+  --teal-soft: #398b7d;
   --gold: #f3b41b;
-  --ink: #271b1c;
-  --muted: #71696a;
+  --ink: #173f3a;
+  --muted: #63736f;
   --paper: #fcfaf7;
   --line: #e9e1dc;
   --white: #fff;
@@ -73,7 +73,7 @@ button:focus-visible {
   flex: 0 0 auto;
   align-items: center;
   gap: 10px;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 21px;
   font-weight: 850;
   letter-spacing: -0.8px;
@@ -94,7 +94,7 @@ button:focus-visible {
   display: flex;
   align-items: center;
   gap: clamp(16px, 2.4vw, 32px);
-  color: #56494a;
+  color: #49645f;
   font-size: 13px;
   font-weight: 700;
 }
@@ -106,7 +106,7 @@ button:focus-visible {
 
 .nav-links a:hover,
 .back:hover {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
 }
 
 .navcta,
@@ -120,7 +120,7 @@ button:focus-visible {
   border: 1px solid transparent;
   border-radius: 999px;
   background: var(--gold);
-  color: var(--maroon-deep);
+  color: var(--teal-deep);
   font-size: 13px;
   font-weight: 800;
   transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease;
@@ -151,7 +151,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 50%;
   background: var(--white);
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 23px;
   line-height: 1;
   cursor: pointer;
@@ -168,7 +168,7 @@ button:focus-visible {
   align-items: center;
   overflow: hidden;
   padding: 84px 0;
-  background: var(--maroon-deep);
+  background: var(--teal-deep);
   color: var(--white);
   isolation: isolate;
 }
@@ -276,14 +276,14 @@ button:focus-visible {
 }
 
 .section-heading .eyebrow {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
 }
 
 .section-heading h2,
 .route-copy h2,
 .download-copy h2 {
   margin: 13px 0 14px;
-  color: var(--maroon);
+  color: var(--teal);
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(36px, 5vw, 56px);
   font-weight: 500;
@@ -350,7 +350,7 @@ button:focus-visible {
 
 .way-content strong {
   display: block;
-  color: var(--maroon);
+  color: var(--teal);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 23px;
   font-weight: 600;
@@ -370,13 +370,13 @@ button:focus-visible {
   place-items: center;
   border-radius: 50%;
   background: #fbf2df;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 17px;
 }
 
 .route-band {
   overflow: hidden;
-  background: var(--maroon);
+  background: var(--teal);
   color: var(--white);
 }
 
@@ -463,7 +463,7 @@ button:focus-visible {
 
 .journey-copy h2 {
   margin: 12px 0;
-  color: var(--maroon);
+  color: var(--teal);
   font-family: Georgia, "Times New Roman", serif;
   font-size: clamp(34px, 4.5vw, 50px);
   font-weight: 500;
@@ -489,12 +489,12 @@ button:focus-visible {
   gap: 13px;
   padding: 13px 0;
   border-top: 1px solid var(--line);
-  color: #493c3d;
+  color: #425b56;
   font-size: 14px;
 }
 
 .journey-list span {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
   font-size: 11px;
   font-weight: 800;
 }
@@ -512,7 +512,7 @@ button:focus-visible {
 }
 
 .step-number {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
@@ -520,7 +520,7 @@ button:focus-visible {
 
 .step h3 {
   margin: 12px 0 6px;
-  color: var(--maroon);
+  color: var(--teal);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 22px;
   font-weight: 600;
@@ -599,8 +599,8 @@ button:focus-visible {
 
 .footer {
   padding: 54px 0 20px;
-  background: var(--maroon-deep);
-  color: #f9f2ef;
+  background: var(--teal-deep);
+  color: #f2faf7;
 }
 
 .footer-grid {
@@ -615,7 +615,7 @@ button:focus-visible {
 
 .footer-brand p {
   margin: 14px 0 4px;
-  color: #f6e8df;
+  color: #e8f4f0;
   font-size: 14px;
 }
 
@@ -659,7 +659,7 @@ button:focus-visible {
 }
 
 .back {
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 13px;
   font-weight: 700;
 }
@@ -672,7 +672,7 @@ button:focus-visible {
   display: block;
   min-height: 0;
   padding: 64px 0 58px;
-  background: linear-gradient(120deg, var(--maroon-deep), var(--maroon));
+  background: linear-gradient(120deg, var(--teal-deep), var(--teal));
 }
 
 .info-page .hero h1 {
@@ -683,7 +683,7 @@ button:focus-visible {
 
 .info-page .hero p {
   max-width: 700px;
-  color: #f0e5e5;
+  color: #e8f4f0;
   font-size: 17px;
 }
 
@@ -710,13 +710,13 @@ button:focus-visible {
 .toc b {
   display: block;
   margin-bottom: 8px;
-  color: var(--maroon);
+  color: var(--teal);
 }
 
 .toc a {
   display: block;
   padding: 6px 0;
-  color: #635657;
+  color: #61736f;
   font-size: 13px;
 }
 
@@ -726,7 +726,7 @@ button:focus-visible {
 
 .prose h2 {
   margin: 32px 0 9px;
-  color: var(--maroon);
+  color: var(--teal);
   font-family: Georgia, "Times New Roman", serif;
   font-size: 27px;
   font-weight: 600;
@@ -741,13 +741,13 @@ button:focus-visible {
 
 .prose h3 {
   margin: 20px 0 5px;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 17px;
 }
 
 .prose p,
 .prose li {
-  color: #5e5556;
+  color: #61736f;
   font-size: 15px;
 }
 
@@ -757,7 +757,7 @@ button:focus-visible {
 }
 
 .prose a:not(.brand) {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -768,7 +768,7 @@ button:focus-visible {
   border-left: 4px solid var(--gold);
   border-radius: 0 12px 12px 0;
   background: #fff7e2;
-  color: #5c5135;
+  color: #38534d;
   font-size: 13px;
 }
 
@@ -789,7 +789,7 @@ button:focus-visible {
 .mini-card strong {
   display: block;
   margin-bottom: 5px;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 16px;
 }
 
@@ -830,14 +830,14 @@ button:focus-visible {
   place-items: center;
   border-radius: 13px;
   background: #fbf2df;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 20px;
 }
 .discovery-tile strong,
 .discovery-tile small { display: block; }
-.discovery-tile strong { color: var(--maroon); font-size: 14px; }
+.discovery-tile strong { color: var(--teal); font-size: 14px; }
 .discovery-tile small { margin-top: 3px; color: var(--muted); font-size: 11px; line-height: 1.45; }
-.tile-arrow { color: var(--maroon-soft); }
+.tile-arrow { color: var(--teal-soft); }
 .planner-section { background: #fff; }
 .planner-grid {
   display: grid;
@@ -853,11 +853,11 @@ button:focus-visible {
 }
 .planner-main {
   color: white;
-  border-color: var(--maroon);
-  background: linear-gradient(130deg, var(--maroon-deep), var(--maroon));
+  border-color: var(--teal);
+  background: linear-gradient(130deg, var(--teal-deep), var(--teal));
 }
 .planner-kicker {
-  color: var(--maroon-soft);
+  color: var(--teal-soft);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 1.7px;
@@ -865,7 +865,7 @@ button:focus-visible {
 .planner-main .planner-kicker { color: var(--gold); }
 .planner-card h3 {
   margin: 12px 0 9px;
-  color: var(--maroon);
+  color: var(--teal);
   font: 500 clamp(25px, 3vw, 34px)/1.12 Georgia, "Times New Roman", serif;
 }
 .planner-main h3 { color: white; }
@@ -893,7 +893,7 @@ button:focus-visible {
   padding: 0 10px;
   border-radius: 9px;
   background: #f7ead0;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: .8px;
@@ -923,7 +923,7 @@ button:focus-visible {
   border: 5px solid var(--paper);
   border-radius: 50%;
   background: var(--gold);
-  color: var(--maroon-deep);
+  color: var(--teal-deep);
   text-align: center;
   transform: rotate(7deg);
 }
@@ -931,16 +931,16 @@ button:focus-visible {
 .weekend-stamp strong { font: 700 21px Georgia, "Times New Roman", serif; }
 .weekend-copy h2 {
   margin: 12px 0;
-  color: var(--maroon);
+  color: var(--teal);
   font: 500 clamp(35px, 4.6vw, 52px)/1.08 Georgia, "Times New Roman", serif;
   letter-spacing: -1.2px;
 }
 .weekend-copy > p { color: var(--muted); }
 .feature-list { display: grid; gap: 0; margin: 22px 0; padding: 0; list-style: none; }
-.feature-list li { display: flex; gap: 13px; padding: 12px 0; border-top: 1px solid var(--line); color: #493c3d; font-size: 13px; }
-.feature-list span { color: var(--maroon-soft); font-size: 10px; font-weight: 800; }
-.text-link { display: inline-flex; gap: 10px; align-items: center; color: var(--maroon); font-size: 13px; font-weight: 800; }
-.text-link span { color: var(--maroon-soft); font-size: 18px; }
+.feature-list li { display: flex; gap: 13px; padding: 12px 0; border-top: 1px solid var(--line); color: #425b56; font-size: 13px; }
+.feature-list span { color: var(--teal-soft); font-size: 10px; font-weight: 800; }
+.text-link { display: inline-flex; gap: 10px; align-items: center; color: var(--teal); font-size: 13px; font-weight: 800; }
+.text-link span { color: var(--teal-soft); font-size: 18px; }
 .details-section { background: white; }
 .details-grid {
   display: grid;
@@ -963,11 +963,11 @@ button:focus-visible {
   place-items: center;
   border-radius: 12px;
   background: #fbf2df;
-  color: var(--maroon);
+  color: var(--teal);
   font-size: 10px;
   font-weight: 800;
 }
-.detail-item h3 { margin: 0 0 5px; color: var(--maroon); font: 600 19px Georgia, "Times New Roman", serif; }
+.detail-item h3 { margin: 0 0 5px; color: var(--teal); font: 600 19px Georgia, "Times New Roman", serif; }
 .detail-item p { margin: 0; color: var(--muted); font-size: 13px; }
 
 @media (max-width: 700px) {
@@ -1054,20 +1054,20 @@ button:focus-visible {
   .menu-panel a {
     padding: 11px 8px;
     border-radius: 8px;
-    color: #514445;
+    color: #49645f;
     font-size: 14px;
     font-weight: 700;
   }
 
   .menu-panel a:hover {
     background: var(--paper);
-    color: var(--maroon);
+    color: var(--teal);
   }
 
   .menu-panel .mobile-download {
     margin-top: 5px;
     background: var(--gold);
-    color: var(--maroon-deep);
+    color: var(--teal-deep);
     text-align: center;
   }
 
@@ -1278,25 +1278,25 @@ button:focus-visible {
   border-bottom: 1px solid #eee6df;
 }
 .numbers-heading { max-width: 680px; margin: 0 auto 38px; text-align: center; }
-.numbers-heading .eyebrow { color: var(--maroon-soft); }
-.numbers-heading h2 { margin: 10px 0 10px; color: var(--maroon); font-family: Georgia, serif; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; }
+.numbers-heading .eyebrow { color: var(--teal-soft); }
+.numbers-heading h2 { margin: 10px 0 10px; color: var(--teal); font-family: Georgia, serif; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; }
 .numbers-heading p { margin: 0; color: var(--muted); font-size: 16px; }
 .numbers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
 .number-card { min-height: 190px; padding: 23px 22px 20px; display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #ece3dc; border-radius: 15px; box-shadow: 0 10px 28px rgb(18 63 58 / 4%); }
-.number-icon { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 11px; background: #f8f0e7; color: var(--maroon); font-size: 22px; }
-.number-value { color: var(--maroon); font-family: Georgia, serif; font-size: clamp(30px, 3.5vw, 40px); line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; }
+.number-icon { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 11px; background: #f8f0e7; color: var(--teal); font-size: 22px; }
+.number-value { color: var(--teal); font-family: Georgia, serif; font-size: clamp(30px, 3.5vw, 40px); line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; }
 .number-label { margin-top: 9px; color: var(--ink); font-size: 15px; font-weight: 700; }
 .number-note { margin-top: 5px; color: var(--muted); font-size: 12px; }
 .india-coverage { margin-top: 20px; padding: 24px 28px; display: flex; align-items: center; gap: 20px; color: #fff; background: linear-gradient(110deg, #123f3a, #236f64); border-radius: 17px; }
 .coverage-mark { width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 24%); border-radius: 50%; color: var(--gold); font-size: 24px; }
 .india-coverage > div:nth-child(2) { flex: 1; }
-.coverage-kicker { display: block; margin-bottom: 4px; color: #e9c9ce; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.coverage-kicker { display: block; margin-bottom: 4px; color: #bfe0d7; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
 .india-coverage > div:nth-child(2) strong { display: block; font-family: Georgia, serif; font-size: 23px; }
-.india-coverage p { margin: 5px 0 0; color: #eadde0; font-size: 13px; }
+.india-coverage p { margin: 5px 0 0; color: #dceee8; font-size: 13px; }
 .coverage-count { min-width: 115px; padding-left: 25px; border-left: 1px solid rgb(255 255 255 / 22%); text-align: center; }
 .coverage-count strong { display: block; color: var(--gold); font-family: Georgia, serif; font-size: 38px; line-height: 1; }
 .coverage-count span { display: block; margin-top: 5px; color: #fff; font-size: 12px; }
-.numbers-footnote { margin: 13px 0 0; color: #827779; font-size: 11px; text-align: center; }
+.numbers-footnote { margin: 13px 0 0; color: #788984; font-size: 11px; text-align: center; }
 @media (max-width: 760px) {
   .numbers-section { padding: 62px 0 58px; }
   .numbers-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
@@ -1380,7 +1380,7 @@ button:focus-visible {
   padding: 8px 11px;
   border: 1px solid rgb(255 255 255 / 34%);
   border-radius: 999px;
-  background: rgb(13 49 44 / 82%);
+  background: rgb(22 75 67 / 82%);
   color: #fff;
   font-size: 11px;
   font-weight: 800;

@@ -2414,3 +2414,11 @@ button:focus-visible {
     overflow-wrap: anywhere;
   }
 }
+
+/* Improve the visibility of numbered labels on the Five Ways cards */
+#explore .ways-grid .way-content .way-index {
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: .05em !important;
+  margin-right: 7px !important;
+}

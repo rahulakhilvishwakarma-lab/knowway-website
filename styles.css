@@ -2591,3 +2591,14 @@ button:focus-visible {
     letter-spacing: -.8px !important;
   }
 }
+
+
+/* Center the complete glass copy panel within the desert image */
+#download .download-panel {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+#download .download-panel .download-copy {
+  margin: auto !important;
+}

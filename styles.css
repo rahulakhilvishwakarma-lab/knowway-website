@@ -1501,3 +1501,26 @@ button:focus-visible {
     font-size: 12px;
   }
 }
+
+
+/* Clean numbered titles for the Five Ways cards */
+.ways-heading > .eyebrow {
+  display: none;
+}
+.ways-grid .way-kicker,
+.ways-grid .way-number {
+  display: none !important;
+}
+.ways-grid .way-content strong {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+}
+.ways-grid .way-index {
+  color: #39877b;
+  font-family: Arial, sans-serif;
+  font-size: .58em;
+  font-weight: 800;
+  letter-spacing: .04em;
+  flex: 0 0 auto;
+}

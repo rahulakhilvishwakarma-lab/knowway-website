@@ -2198,3 +2198,131 @@ button:focus-visible {
     height: 27px;
   }
 }
+
+
+/* Final precise spacing + horizontal image-right discovery rows */
+#knowway-highlights.quick-facts {
+  padding-top: 18px !important;
+  padding-bottom: 14px !important;
+}
+#knowway-highlights .highlights-heading {
+  margin-bottom: 20px !important;
+}
+#explore.ways.section {
+  padding-top: 18px !important;
+  padding-bottom: 42px !important;
+}
+#explore .ways-heading {
+  margin-bottom: 22px !important;
+}
+#explore .ways-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+#explore .ways-grid > a.way-card,
+#explore .ways-grid > a.way-card:nth-child(4),
+#explore .ways-grid > a.way-card:nth-child(5) {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) 40% !important;
+  grid-template-rows: 1fr !important;
+  grid-column: auto !important;
+  align-items: stretch !important;
+  min-height: 190px !important;
+  overflow: hidden !important;
+}
+#explore .ways-grid > a.way-card > img {
+  grid-column: 2 !important;
+  grid-row: 1 !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 190px !important;
+  object-fit: cover !important;
+}
+#explore .ways-grid > a.way-card > .way-content {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  min-width: 0 !important;
+  min-height: 190px !important;
+  padding: 15px 12px 13px 16px !important;
+  gap: 8px !important;
+}
+#explore .ways-grid .way-copy {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+}
+#explore .ways-grid .way-content strong {
+  display: block !important;
+  font-size: 20px !important;
+  line-height: 1.15 !important;
+}
+#explore .ways-grid .way-content .way-index {
+  display: inline !important;
+  margin-right: 5px !important;
+  font-size: 11px !important;
+}
+#explore .ways-grid .way-description {
+  display: block !important;
+  margin-top: 8px !important;
+  font-size: 11px !important;
+  line-height: 1.45 !important;
+}
+#explore .ways-grid .way-arrow {
+  align-self: flex-end !important;
+  flex: 0 0 28px !important;
+  width: 28px !important;
+  height: 28px !important;
+}
+@media (max-width: 700px) {
+  #knowway-highlights.quick-facts {
+    padding-top: 12px !important;
+    padding-bottom: 10px !important;
+  }
+  #explore.ways.section {
+    padding-top: 12px !important;
+    padding-bottom: 32px !important;
+  }
+  #explore .ways-heading {
+    margin-bottom: 16px !important;
+  }
+  #explore .ways-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+  }
+  #explore .ways-grid > a.way-card,
+  #explore .ways-grid > a.way-card:nth-child(4),
+  #explore .ways-grid > a.way-card:nth-child(5),
+  #explore .ways-grid > a.way-card:last-child {
+    grid-column: 1 !important;
+    grid-template-columns: minmax(0, 1fr) 38% !important;
+    min-height: 156px !important;
+  }
+  #explore .ways-grid > a.way-card > img {
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 156px !important;
+  }
+  #explore .ways-grid > a.way-card > .way-content {
+    grid-column: 1 !important;
+    grid-row: 1 !important;
+    min-height: 156px !important;
+    padding: 12px 9px 10px 12px !important;
+  }
+  #explore .ways-grid .way-content strong {
+    font-size: 18px !important;
+  }
+  #explore .ways-grid .way-description {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+}

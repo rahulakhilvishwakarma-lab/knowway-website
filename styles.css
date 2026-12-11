@@ -546,7 +546,7 @@ button:focus-visible {
   padding: clamp(24px, 5vw, 58px);
   border: 1px solid rgb(35 111 100 / 18%);
   border-radius: 26px;
-  background: url("assets/knowway-hero-fort.jpg") center 48% / cover no-repeat;
+  background: url("assets/rajasthan-fort-lake.webp") center 48% / cover no-repeat;
   color: var(--white);
 }
 
@@ -556,12 +556,10 @@ button:focus-visible {
   width: min(100%, 590px);
   max-width: 590px;
   padding: clamp(22px, 3.2vw, 34px);
-  border: 1px solid rgb(255 255 255 / 28%);
+  border: 1px solid rgb(255 255 255 / 14%);
   border-radius: 20px;
-  background: rgb(8 65 57 / 48%);
-  box-shadow: 0 14px 38px rgb(5 39 34 / 18%);
-  -webkit-backdrop-filter: blur(3px);
-  backdrop-filter: blur(3px);
+  background: rgb(8 65 57 / 14%);
+  box-shadow: 0 8px 22px rgb(5 39 34 / 8%);
 }
 
 .download-copy .eyebrow {
@@ -1213,7 +1211,7 @@ button:focus-visible {
     width: min(100%, 100%);
     padding: 20px 18px;
     border-radius: 16px;
-    background: rgb(8 65 57 / 56%);
+    background: rgb(8 65 57 / 20%);
   }
 
   .footer {

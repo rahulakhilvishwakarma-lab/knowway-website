@@ -1,15 +1,15 @@
 :root {
   color-scheme: light;
-  --maroon: #4a1020;
-  --maroon-deep: #2b0912;
-  --maroon-soft: #6a2938;
+  --maroon: #236f64;
+  --maroon-deep: #123f3a;
+  --maroon-soft: #39877b;
   --gold: #f3b41b;
   --ink: #271b1c;
   --muted: #71696a;
   --paper: #fcfaf7;
   --line: #e9e1dc;
   --white: #fff;
-  --shadow: 0 22px 60px rgb(43 9 18 / 10%);
+  --shadow: 0 22px 60px rgb(18 63 58 / 10%);
 }
 
 * {
@@ -55,7 +55,7 @@ button:focus-visible {
   position: sticky;
   z-index: 20;
   top: 0;
-  border-bottom: 1px solid rgb(74 16 32 / 8%);
+  border-bottom: 1px solid rgb(35 111 100 / 8%);
   background: rgb(255 255 255 / 94%);
   backdrop-filter: blur(16px);
 }
@@ -178,8 +178,8 @@ button:focus-visible {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(43 9 18 / 94%) 0%, rgb(43 9 18 / 82%) 38%, rgb(43 9 18 / 25%) 76%, rgb(43 9 18 / 22%) 100%),
-    linear-gradient(0deg, rgb(43 9 18 / 18%), transparent 50%);
+    linear-gradient(90deg, rgb(18 63 58 / 94%) 0%, rgb(18 63 58 / 82%) 38%, rgb(18 63 58 / 25%) 76%, rgb(18 63 58 / 22%) 100%),
+    linear-gradient(0deg, rgb(18 63 58 / 18%), transparent 50%);
   content: "";
 }
 
@@ -319,7 +319,7 @@ button:focus-visible {
   border: 1px solid var(--line);
   border-radius: 22px;
   background: var(--white);
-  box-shadow: 0 8px 26px rgb(43 9 18 / 4%);
+  box-shadow: 0 8px 26px rgb(18 63 58 / 4%);
   transition: transform 220ms ease, box-shadow 220ms ease;
 }
 
@@ -404,7 +404,7 @@ button:focus-visible {
   min-height: 270px;
   border-radius: 24px;
   object-fit: cover;
-  box-shadow: 0 22px 48px rgb(25 5 10 / 25%);
+  box-shadow: 0 22px 48px rgb(10 45 41 / 25%);
 }
 
 .route-options {
@@ -546,7 +546,7 @@ button:focus-visible {
   padding: clamp(32px, 6vw, 70px);
   border-radius: 26px;
   background:
-    linear-gradient(105deg, rgb(43 9 18 / 96%), rgb(74 16 32 / 82%) 62%, rgb(74 16 32 / 53%)),
+    linear-gradient(105deg, rgb(18 63 58 / 96%), rgb(35 111 100 / 82%) 62%, rgb(35 111 100 / 53%)),
     url("assets/knowway-hero-fort.jpg") center 48% / cover;
   color: var(--white);
 }
@@ -1092,8 +1092,8 @@ button:focus-visible {
 
   .hero::before {
     background:
-      linear-gradient(90deg, rgb(43 9 18 / 85%), rgb(43 9 18 / 50%) 100%),
-      linear-gradient(0deg, rgb(43 9 18 / 35%), transparent 80%);
+      linear-gradient(90deg, rgb(18 63 58 / 85%), rgb(18 63 58 / 50%) 100%),
+      linear-gradient(0deg, rgb(18 63 58 / 35%), transparent 80%);
   }
 
   .hero-image {
@@ -1282,12 +1282,12 @@ button:focus-visible {
 .numbers-heading h2 { margin: 10px 0 10px; color: var(--maroon); font-family: Georgia, serif; font-size: clamp(32px, 4vw, 46px); line-height: 1.12; }
 .numbers-heading p { margin: 0; color: var(--muted); font-size: 16px; }
 .numbers-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-.number-card { min-height: 190px; padding: 23px 22px 20px; display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #ece3dc; border-radius: 15px; box-shadow: 0 10px 28px rgb(43 9 18 / 4%); }
+.number-card { min-height: 190px; padding: 23px 22px 20px; display: flex; flex-direction: column; align-items: flex-start; background: #fff; border: 1px solid #ece3dc; border-radius: 15px; box-shadow: 0 10px 28px rgb(18 63 58 / 4%); }
 .number-icon { width: 38px; height: 38px; display: grid; place-items: center; margin-bottom: 14px; border-radius: 11px; background: #f8f0e7; color: var(--maroon); font-size: 22px; }
 .number-value { color: var(--maroon); font-family: Georgia, serif; font-size: clamp(30px, 3.5vw, 40px); line-height: 1; font-weight: 700; font-variant-numeric: tabular-nums; }
 .number-label { margin-top: 9px; color: var(--ink); font-size: 15px; font-weight: 700; }
 .number-note { margin-top: 5px; color: var(--muted); font-size: 12px; }
-.india-coverage { margin-top: 20px; padding: 24px 28px; display: flex; align-items: center; gap: 20px; color: #fff; background: linear-gradient(110deg, #35101b, #5a1d2d); border-radius: 17px; }
+.india-coverage { margin-top: 20px; padding: 24px 28px; display: flex; align-items: center; gap: 20px; color: #fff; background: linear-gradient(110deg, #123f3a, #236f64); border-radius: 17px; }
 .coverage-mark { width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center; border: 1px solid rgb(255 255 255 / 24%); border-radius: 50%; color: var(--gold); font-size: 24px; }
 .india-coverage > div:nth-child(2) { flex: 1; }
 .coverage-kicker { display: block; margin-bottom: 4px; color: #e9c9ce; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }

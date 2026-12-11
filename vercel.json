@@ -76,26 +76,6 @@
   ],
   "redirects": [
     {
-      "source": "/about",
-      "destination": "/#knowway-about",
-      "permanent": true
-    },
-    {
-      "source": "/about.html",
-      "destination": "/#knowway-about",
-      "permanent": true
-    },
-    {
-      "source": "/how-it-works",
-      "destination": "/#how-it-works",
-      "permanent": true
-    },
-    {
-      "source": "/how-it-works.html",
-      "destination": "/#how-it-works",
-      "permanent": true
-    },
-    {
       "source": "/contact",
       "destination": "/#contact-info",
       "permanent": true
@@ -103,26 +83,6 @@
     {
       "source": "/contact.html",
       "destination": "/#contact-info",
-      "permanent": true
-    },
-    {
-      "source": "/privacy-policy",
-      "destination": "/#privacy-policy",
-      "permanent": true
-    },
-    {
-      "source": "/privacy-policy.html",
-      "destination": "/#privacy-policy",
-      "permanent": true
-    },
-    {
-      "source": "/terms-and-conditions",
-      "destination": "/#terms-and-conditions",
-      "permanent": true
-    },
-    {
-      "source": "/terms-and-conditions.html",
-      "destination": "/#terms-and-conditions",
       "permanent": true
     },
     {

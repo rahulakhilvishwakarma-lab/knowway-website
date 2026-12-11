@@ -550,18 +550,29 @@ button:focus-visible {
   color: var(--white);
 }
 
+.download-panel::before {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(18 63 58 / 72%) 0%, rgb(18 63 58 / 54%) 38%, rgb(18 63 58 / 12%) 76%, rgb(18 63 58 / 7%) 100%),
+    linear-gradient(0deg, rgb(18 63 58 / 8%), transparent 50%);
+  content: "";
+  pointer-events: none;
+}
+
 .download-copy {
   position: relative;
   z-index: 1;
   width: min(100%, 590px);
   max-width: 590px;
   padding: clamp(22px, 3.2vw, 34px);
-  border: 1px solid rgb(220 246 238 / 38%);
-  border-radius: 20px;
-  background: linear-gradient(135deg, rgb(13 78 69 / 86%) 0%, rgb(35 111 100 / 74%) 58%, rgb(48 128 114 / 64%) 100%);
-  box-shadow: 0 14px 34px rgb(4 39 34 / 24%);
-  -webkit-backdrop-filter: blur(5px);
-  backdrop-filter: blur(5px);
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
 }
 
 .download-copy .eyebrow {
@@ -1210,11 +1221,15 @@ button:focus-visible {
     background-position: 63% center;
   }
 
+  .download-panel::before {
+    background:
+      linear-gradient(90deg, rgb(18 63 58 / 72%) 0%, rgb(18 63 58 / 54%) 48%, rgb(18 63 58 / 18%) 100%),
+      linear-gradient(0deg, rgb(18 63 58 / 10%), transparent 65%);
+  }
+
   .download-copy {
     width: min(100%, 100%);
     padding: 20px 18px;
-    border-radius: 16px;
-    background: linear-gradient(135deg, rgb(13 78 69 / 90%) 0%, rgb(35 111 100 / 80%) 62%, rgb(48 128 114 / 72%) 100%);
   }
 
   .footer {

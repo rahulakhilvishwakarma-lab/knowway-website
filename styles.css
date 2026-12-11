@@ -2349,3 +2349,36 @@ button:focus-visible {
     overflow-wrap: anywhere;
   }
 }
+
+
+/* Keep Explore, KnowWay and Contact together on one footer row on mobile */
+@media (max-width: 700px) {
+  .footer-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+    gap: 22px 12px;
+  }
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+  .footer-column {
+    min-width: 0;
+  }
+  .footer-title {
+    font-size: 9px;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  .footer-grid > div > a:not(.brand) {
+    width: auto;
+    max-width: 100%;
+    margin: 8px 0;
+    font-size: 10px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+  }
+  .footer-contact a {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}

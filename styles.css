@@ -1227,8 +1227,8 @@ button:focus-visible {
 
   .download-panel::before {
     background:
-      linear-gradient(90deg, rgb(18 63 58 / 72%) 0%, rgb(18 63 58 / 54%) 48%, rgb(18 63 58 / 18%) 100%),
-      linear-gradient(0deg, rgb(18 63 58 / 10%), transparent 65%);
+      linear-gradient(90deg, rgb(18 63 58 / 22%) 0%, rgb(18 63 58 / 12%) 48%, rgb(18 63 58 / 5%) 100%),
+      linear-gradient(0deg, rgb(18 63 58 / 4%), transparent 65%);
   }
 
   .download-copy {
@@ -2494,9 +2494,9 @@ button:focus-visible {
   background: linear-gradient(135deg, rgba(13, 119, 103, .28), rgba(8, 72, 65, .28)) !important;
   border: 1px solid rgba(125, 239, 215, .72) !important;
   border-radius: 22px !important;
-  box-shadow: 0 0 0 1px rgba(92, 230, 200, .20), 0 0 34px rgba(35, 205, 174, .42), 0 14px 34px rgba(4, 45, 40, .32), inset 0 1px 0 rgba(240, 255, 250, .24) !important;
-  -webkit-backdrop-filter: blur(12px) !important;
-  backdrop-filter: blur(12px) !important;
+  box-shadow: 0 0 0 1px rgba(92, 230, 200, .16), 0 0 26px rgba(35, 205, 174, .30), 0 12px 28px rgba(4, 45, 40, .22), inset 0 1px 0 rgba(240, 255, 250, .20) !important;
+  -webkit-backdrop-filter: blur(2px) !important;
+  backdrop-filter: blur(2px) !important;
 }
 #download .download-panel .download-copy .eyebrow,
 #download .download-panel .download-copy h2 {

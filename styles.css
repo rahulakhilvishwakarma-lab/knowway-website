@@ -2422,3 +2422,23 @@ button:focus-visible {
   letter-spacing: .05em !important;
   margin-right: 7px !important;
 }
+
+
+/* Soft teal outer frame for the Google Play call-to-action */
+.download-store-wrap {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 18px;
+  padding: 7px;
+  border: 1px solid rgb(111 218 197 / 48%);
+  border-radius: 17px;
+  background: linear-gradient(135deg, rgb(20 112 98 / 58%), rgb(15 74 67 / 36%));
+  box-shadow: 0 8px 24px rgb(7 54 48 / 22%), inset 0 1px 0 rgb(255 255 255 / 16%);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+.download-store-wrap .store-badge {
+  margin-top: 0;
+  border-color: rgb(255 255 255 / 42%);
+  background: rgb(255 255 255 / 12%);
+}

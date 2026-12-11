@@ -2429,13 +2429,17 @@ button:focus-visible {
   display: inline-flex;
   align-items: center;
   margin-top: 18px;
-  padding: 7px;
-  border: 1px solid rgb(111 218 197 / 48%);
-  border-radius: 17px;
-  background: linear-gradient(135deg, rgb(20 112 98 / 58%), rgb(15 74 67 / 36%));
-  box-shadow: 0 8px 24px rgb(7 54 48 / 22%), inset 0 1px 0 rgb(255 255 255 / 16%);
-  -webkit-backdrop-filter: blur(8px);
-  backdrop-filter: blur(8px);
+  padding: 8px;
+  border: 1px solid rgb(105 230 204 / 78%);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgb(22 145 125 / 78%), rgb(17 99 88 / 66%));
+  box-shadow:
+    0 0 0 1px rgb(92 220 194 / 18%),
+    0 0 22px rgb(38 190 163 / 38%),
+    0 9px 26px rgb(7 54 48 / 28%),
+    inset 0 1px 0 rgb(225 255 247 / 28%);
+  -webkit-backdrop-filter: blur(9px);
+  backdrop-filter: blur(9px);
 }
 .download-store-wrap .store-badge {
   margin-top: 0;

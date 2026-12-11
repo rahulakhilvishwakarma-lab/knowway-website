@@ -2487,3 +2487,23 @@ button:focus-visible {
   background: rgb(7 67 59 / 28%);
   border-color: rgb(225 255 247 / 48%);
 }
+
+
+/* Final, high-specificity styling for the complete download text + Play Store group */
+#download .download-panel .download-copy {
+  background: linear-gradient(135deg, rgba(13, 119, 103, .94), rgba(8, 72, 65, .88)) !important;
+  border: 1px solid rgba(125, 239, 215, .72) !important;
+  border-radius: 22px !important;
+  box-shadow: 0 0 0 1px rgba(92, 230, 200, .20), 0 0 34px rgba(35, 205, 174, .42), 0 14px 34px rgba(4, 45, 40, .32), inset 0 1px 0 rgba(240, 255, 250, .24) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  backdrop-filter: blur(12px) !important;
+}
+#download .download-panel .download-copy .eyebrow,
+#download .download-panel .download-copy h2 {
+  color: #fff !important;
+}
+#download .download-panel .download-store-wrap {
+  background: linear-gradient(135deg, rgba(22, 151, 129, .96), rgba(9, 91, 80, .92)) !important;
+  border: 1px solid rgba(137, 246, 221, .90) !important;
+  box-shadow: 0 0 0 1px rgba(92, 230, 200, .24), 0 0 26px rgba(35, 205, 174, .48), inset 0 1px 0 rgba(240, 255, 250, .28) !important;
+}

@@ -2491,7 +2491,7 @@ button:focus-visible {
 
 /* Final, high-specificity styling for the complete download text + Play Store group */
 #download .download-panel .download-copy {
-  background: linear-gradient(135deg, rgba(13, 119, 103, .94), rgba(8, 72, 65, .88)) !important;
+  background: linear-gradient(135deg, rgba(13, 119, 103, .50), rgba(8, 72, 65, .50)) !important;
   border: 1px solid rgba(125, 239, 215, .72) !important;
   border-radius: 22px !important;
   box-shadow: 0 0 0 1px rgba(92, 230, 200, .20), 0 0 34px rgba(35, 205, 174, .42), 0 14px 34px rgba(4, 45, 40, .32), inset 0 1px 0 rgba(240, 255, 250, .24) !important;

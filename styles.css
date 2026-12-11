@@ -2507,3 +2507,50 @@ button:focus-visible {
   border: 1px solid rgba(137, 246, 221, .90) !important;
   box-shadow: 0 0 0 1px rgba(92, 230, 200, .24), 0 0 26px rgba(35, 205, 174, .48), inset 0 1px 0 rgba(240, 255, 250, .28) !important;
 }
+
+
+/* Download banner final alignment and authentic Play badge treatment */
+#download .download-copy .eyebrow {
+  display: block !important;
+  white-space: nowrap !important;
+  letter-spacing: 1.35px;
+}
+#download .download-copy .eyebrow::before {
+  display: none !important;
+  content: none !important;
+}
+#download .download-store-wrap {
+  display: flex !important;
+  width: 100% !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin-top: 20px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+#download .download-store-wrap .store-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 0 !important;
+  border: 1px solid rgba(255, 255, 255, .68) !important;
+  border-radius: 12px !important;
+  background: rgba(12, 28, 25, .48) !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, .16) !important;
+}
+#download .google-play-icon {
+  width: 30px !important;
+  height: 30px !important;
+  flex-basis: 30px !important;
+}
+@media (max-width: 700px) {
+  #download .download-copy .eyebrow {
+    font-size: 9px !important;
+    letter-spacing: 1.05px !important;
+  }
+}

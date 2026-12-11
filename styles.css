@@ -567,12 +567,16 @@ button:focus-visible {
   width: min(100%, 590px);
   max-width: 590px;
   padding: clamp(22px, 3.2vw, 34px);
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
+  border: 1px solid rgb(116 231 207 / 42%);
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgb(18 119 103 / 78%), rgb(13 73 66 / 60%));
+  box-shadow:
+    0 0 0 1px rgb(92 220 194 / 12%),
+    0 0 28px rgb(38 190 163 / 25%),
+    0 12px 30px rgb(7 54 48 / 24%),
+    inset 0 1px 0 rgb(225 255 247 / 18%);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .download-copy .eyebrow {

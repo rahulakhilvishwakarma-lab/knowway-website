@@ -178,8 +178,8 @@ button:focus-visible {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(18 63 58 / 72%) 0%, rgb(18 63 58 / 54%) 38%, rgb(18 63 58 / 12%) 76%, rgb(18 63 58 / 7%) 100%),
-    linear-gradient(0deg, rgb(18 63 58 / 8%), transparent 50%);
+    linear-gradient(90deg, rgb(18 63 58 / 32%) 0%, rgb(18 63 58 / 22%) 38%, rgb(18 63 58 / 8%) 76%, rgb(18 63 58 / 4%) 100%),
+    linear-gradient(0deg, rgb(18 63 58 / 5%), transparent 50%);
   content: "";
 }
 
@@ -2491,7 +2491,7 @@ button:focus-visible {
 
 /* Final, high-specificity styling for the complete download text + Play Store group */
 #download .download-panel .download-copy {
-  background: linear-gradient(135deg, rgba(13, 119, 103, .50), rgba(8, 72, 65, .50)) !important;
+  background: linear-gradient(135deg, rgba(13, 119, 103, .28), rgba(8, 72, 65, .28)) !important;
   border: 1px solid rgba(125, 239, 215, .72) !important;
   border-radius: 22px !important;
   box-shadow: 0 0 0 1px rgba(92, 230, 200, .20), 0 0 34px rgba(35, 205, 174, .42), 0 14px 34px rgba(4, 45, 40, .32), inset 0 1px 0 rgba(240, 255, 250, .24) !important;

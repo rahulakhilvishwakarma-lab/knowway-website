@@ -178,8 +178,8 @@ button:focus-visible {
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(18 63 58 / 94%) 0%, rgb(18 63 58 / 82%) 38%, rgb(18 63 58 / 25%) 76%, rgb(18 63 58 / 22%) 100%),
-    linear-gradient(0deg, rgb(18 63 58 / 18%), transparent 50%);
+    linear-gradient(90deg, rgb(18 63 58 / 72%) 0%, rgb(18 63 58 / 54%) 38%, rgb(18 63 58 / 12%) 76%, rgb(18 63 58 / 7%) 100%),
+    linear-gradient(0deg, rgb(18 63 58 / 8%), transparent 50%);
   content: "";
 }
 
@@ -1101,8 +1101,8 @@ button:focus-visible {
 
   .hero::before {
     background:
-      linear-gradient(90deg, rgb(18 63 58 / 85%), rgb(18 63 58 / 50%) 100%),
-      linear-gradient(0deg, rgb(18 63 58 / 35%), transparent 80%);
+      linear-gradient(90deg, rgb(18 63 58 / 62%), rgb(18 63 58 / 24%) 100%),
+      linear-gradient(0deg, rgb(18 63 58 / 12%), transparent 80%);
   }
 
   .hero-image {

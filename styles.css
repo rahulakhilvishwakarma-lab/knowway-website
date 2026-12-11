@@ -546,7 +546,7 @@ button:focus-visible {
   padding: clamp(24px, 5vw, 58px);
   border: 1px solid rgb(35 111 100 / 18%);
   border-radius: 26px;
-  background: url("assets/rajasthan-fort-lake.webp") center 48% / cover no-repeat;
+  background: url("assets/thar-desert.webp") center 48% / cover no-repeat;
   color: var(--white);
 }
 

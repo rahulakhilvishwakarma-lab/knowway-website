@@ -2450,3 +2450,40 @@ button:focus-visible {
   border-color: rgb(255 255 255 / 42%);
   background: rgb(255 255 255 / 12%);
 }
+
+
+/* Match the reference: a clear teal-glass panel around the headline and Play badge */
+.download-copy {
+  border: 1px solid rgb(112 231 205 / 56%);
+  border-radius: 22px;
+  background: linear-gradient(135deg, rgb(12 112 98 / 86%) 0%, rgb(11 77 69 / 78%) 100%);
+  box-shadow:
+    0 0 0 1px rgb(87 224 194 / 16%),
+    0 0 30px rgb(34 190 163 / 30%),
+    0 14px 34px rgb(4 45 40 / 30%),
+    inset 0 1px 0 rgb(235 255 250 / 20%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+}
+.download-copy .eyebrow,
+.download-copy h2 {
+  color: #fff;
+}
+.download-store-wrap {
+  border-color: rgb(125 239 215 / 82%);
+  background: linear-gradient(135deg, rgb(19 143 123 / 88%), rgb(11 91 80 / 82%));
+  box-shadow:
+    0 0 0 1px rgb(94 231 203 / 20%),
+    0 0 24px rgb(39 204 174 / 40%),
+    inset 0 1px 0 rgb(239 255 250 / 30%);
+}
+.google-play-icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+}
+.download-store-wrap .store-badge {
+  background: rgb(7 67 59 / 28%);
+  border-color: rgb(225 255 247 / 48%);
+}

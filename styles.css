@@ -2642,3 +2642,21 @@ button:focus-visible {
     font-size: 19px !important;
   }
 }
+
+
+/* Mobile: lift the teal glass panel towards the top of the desert image */
+@media (max-width: 700px) {
+  #download .download-panel {
+    align-items: flex-start !important;
+    justify-content: center !important;
+    padding-top: 22px !important;
+    padding-bottom: 22px !important;
+  }
+  #download .download-panel .download-copy {
+    margin: 0 auto !important;
+  }
+}
+#download .download-panel .download-copy h2 em {
+  color: #f5bd36 !important;
+  font-style: normal !important;
+}

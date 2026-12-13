@@ -2660,3 +2660,31 @@ button:focus-visible {
   color: #f5bd36 !important;
   font-style: normal !important;
 }
+
+
+/* Mobile footer rhythm: clearer breathing room without changing its content */
+@media (max-width: 700px) {
+  .footer {
+    padding-top: 44px;
+    padding-bottom: 22px;
+  }
+  .footer-grid {
+    row-gap: 25px;
+  }
+  .footer-brand p {
+    margin-top: 16px;
+    margin-bottom: 0;
+    line-height: 1.5;
+  }
+  .footer-column .footer-title {
+    margin-bottom: 12px;
+  }
+  .footer-grid > .footer-column > a:not(.brand) {
+    margin: 10px 0;
+    line-height: 1.5;
+  }
+  .copyright {
+    margin-top: 28px;
+    padding-top: 18px;
+  }
+}

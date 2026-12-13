@@ -2688,3 +2688,57 @@ button:focus-visible {
     padding-top: 18px;
   }
 }
+
+
+/* Footer refinement: compact top spacing, close slogan, crisp white links */
+.footer {
+  padding-top: 34px;
+}
+.footer-brand .brand {
+  line-height: 1;
+}
+.footer-brand .brand img {
+  display: block;
+}
+.footer-brand p {
+  margin: 10px 0 0;
+  color: #fff;
+  line-height: 1.35;
+}
+.footer-brand .footer-accent {
+  color: var(--gold);
+}
+.footer-grid > .footer-column > a:not(.brand),
+.footer-contact a,
+.footer-grid > div > a:not(.brand) {
+  color: #fff !important;
+}
+@media (max-width: 700px) {
+  .footer {
+    padding-top: 28px;
+    padding-bottom: 20px;
+  }
+  .footer-grid {
+    row-gap: 20px;
+    column-gap: 12px;
+  }
+  .footer-brand p {
+    margin-top: 9px;
+    line-height: 1.35;
+  }
+  .footer-column .footer-title {
+    margin-bottom: 9px;
+  }
+  .footer-grid > .footer-column > a:not(.brand) {
+    margin: 7px 0;
+    line-height: 1.4;
+    color: #fff !important;
+  }
+  .footer-contact a {
+    color: #fff !important;
+  }
+  .copyright {
+    margin-top: 22px;
+    padding-top: 15px;
+  }
+}

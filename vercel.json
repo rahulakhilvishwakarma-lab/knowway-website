@@ -54,6 +54,126 @@
   ],
   "rewrites": [
     {
+      "source": "/api/og-image",
+      "destination": "https://knowway-seven.vercel.app/api/og-image"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "place"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "spot"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "itinerary"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "route"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "weekendTrip"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "weekend_trip"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        },
+        {
+          "type": "query",
+          "key": "vibe"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
+      "source": "/(place|places|spot|attraction|itinerary|route|routes|weekend|weekend-trip|weekend-trail|trail|trails)/:id",
+      "has": [
+        {
+          "type": "header",
+          "key": "user-agent",
+          "value": "[Ww]hats[Aa]pp|TelegramBot|facebookexternalhit|Facebot|Twitterbot|Slackbot|Discordbot|LinkedInBot|SkypeUriPreview|Pinterest|Google-InspectionTool"
+        }
+      ],
+      "destination": "https://knowway-seven.vercel.app/api/index.ts"
+    },
+    {
       "source": "/place/:id",
       "destination": "/index.html"
     },
